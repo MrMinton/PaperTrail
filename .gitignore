@@ -1,0 +1,4 @@
+# Research papers and their Markdown transcriptions (some are copyrighted)
+*.pdf
+data/papers/
+data/markdown/
