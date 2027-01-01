@@ -1,0 +1,20 @@
+# Model names and retrieval settings. Paths are relative to this file.
+
+[paths]
+markdown = "data/markdown"
+index = "data/index"
+
+[embedding]
+# After changing the model, delete the index folder and index again:
+# vectors from different models can't be compared.
+model = "Qwen/Qwen3-Embedding-0.6B"
+device = "cuda"
+batch_size = 4
+
+[chunking]
+# Measured in characters. 1000 characters is roughly 150 words.
+size = 1000
+overlap = 100
+
+[retrieval]
+top_k = 6

@@ -2,3 +2,18 @@
 *.pdf
 data/papers/
 data/markdown/
+
+# Local search index (contains the papers' text)
+data/index/
+
+# API keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
